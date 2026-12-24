@@ -161,3 +161,14 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 
 .port-cards { margin-top: 20px; }
 .port-art { display: block; width: 100%; height: auto; border-radius: 11px 11px 0 0; border-bottom: 1px solid var(--line); }
+
+.panel-study { --control: #f5ae90; padding: clamp(20px, 3vw, 40px); margin-bottom: 32px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.panel-study.je-8086 { --control: #9acfea; }
+.panel-study h2 { font-size: clamp(25px, 3vw, 36px); }
+.panel-study p { max-width: 65ch; margin: 10px 0 24px; color: var(--muted); line-height: 1.6; }
+.panel-controls { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.panel-controls > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; }
+.panel-controls output { color: var(--control); font: 13px var(--mono); }
+.panel-controls input { grid-column: 1/-1; width: 100%; margin: 0; min-height: 28px; accent-color: var(--control); }
+@media (max-width: 880px) { .panel-controls { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .panel-controls { grid-template-columns: 1fr; } }

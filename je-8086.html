@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101312">
+  <meta name="description" content="Explore the proposed JE-8086 control layout and port status for standalone Maschine+.">
+  <title>JE-8086 for Maschine+ — KTRLLABS</title>
+  <link rel="icon" type="image/svg+xml" href="assets/ktrllabs-mark.svg?v=flat-flask">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast frame">
+    <a class="identity" href="index.html" aria-label="KTRLLABS home"><img src="assets/ktrllabs-logo.svg?v=flat-flask" width="278" height="48" alt="KTRLLABS"></a>
+    <nav aria-label="Main navigation"><a href="index.html#apps">Collection</a><a href="index.html#releases">Release status</a><a class="support-nav" href="https://ko-fi.com/A5H62CZM3T">Support on Ko-fi</a></nav>
+  </header>
+  <main id="main" class="frame project">
+    <a class="back" href="maschine-plus.html#ports-title">← Maschine+ plug-ins</a>
+    <section class="project-head">
+      <div><p class="eyebrow">Maschine+ · Port candidate</p><h1>JE-8086</h1>
+        <p class="intro">A possible standalone port of The Usual Suspects’ instrument for the Roland JP-8000 family.</p></div>
+      <img class="port-art" src="assets/je-8086-concept.svg" width="600" height="236" alt="">
+    </section>
+    <section class="panel-study je-8086" aria-labelledby="panel-title">
+      <h2 id="panel-title">Control layout study</h2>
+      <p>This panel study groups two Super Saw controls with the filter so you can explore spread, blend and brightness on a single page. Adjust the sliders to preview the values.</p>
+      <div class="panel-controls">
+        <div><label for="p0">Detune</label><output for="p0" id="v0">32%</output>
+          <input id="p0" type="range" min="0" max="100" value="32" oninput="document.getElementById('v0').value = this.value + '%'"></div>
+        <div><label for="p1">Mix</label><output for="p1" id="v1">58%</output>
+          <input id="p1" type="range" min="0" max="100" value="58" oninput="document.getElementById('v1').value = this.value + '%'"></div>
+        <div><label for="p2">Cutoff</label><output for="p2" id="v2">72%</output>
+          <input id="p2" type="range" min="0" max="100" value="72" oninput="document.getElementById('v2').value = this.value + '%'"></div>
+        <div><label for="p3">Resonance</label><output for="p3" id="v3">18%</output>
+          <input id="p3" type="range" min="0" max="100" value="18" oninput="document.getElementById('v3').value = this.value + '%'"></div>
+      </div>
+    </section>
+    <div class="project-body">
+      <section><h2>Port status</h2><p>Concept stage. A playable Maschine+ build, hardware testing and an SD-card installer are still pending.</p></section>
+      <section><h2>Project credits</h2><div><p>The Usual Suspects developed JE-8086. KTRLLABS created this control layout concept for Maschine+.</p>
+        <a class="guide-link" href="https://theusualsuspects.io/downloads/je8086">Visit the original instrument ↗</a></div></section>
+    </div>
+  </main>
+  <footer class="frame"><div><a class="footer-brand" href="index.html" aria-label="KTRLLABS home"><img src="assets/ktrllabs-logo.svg?v=flat-flask" width="278" height="48" alt="KTRLLABS"></a><p>Developed by Jason Robinson</p>
+      <div class="support">
+        <a class="support-link" href="https://ko-fi.com/A5H62CZM3T">Support me on Ko-fi</a>
+        <script src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script>
+        <script>
+          if (window.kofiwidget2) {
+            kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'A5H62CZM3T');
+            kofiwidget2.draw();
+          }
+        </script>
+      </div>
+    </div><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
