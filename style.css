@@ -158,3 +158,6 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
   .setup-guide { grid-template-columns: 1fr; }
   .plugin-list a { gap: 8px; }
 }
+
+.port-cards { margin-top: 20px; }
+.port-art { display: block; width: 100%; height: auto; border-radius: 11px 11px 0 0; border-bottom: 1px solid var(--line); }
