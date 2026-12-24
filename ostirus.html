@@ -23,17 +23,29 @@
       <img class="port-art" src="assets/ostirus-concept.svg" width="600" height="236" alt="">
     </section>
     <section class="panel-study ostirus" aria-labelledby="panel-title">
-      <h2 id="panel-title">Control layout study</h2>
-      <p>The proposed panel puts oscillator balance and filter controls on one page for shaping a patch from the Maschine+ encoders. Adjust the sliders to preview the values.</p>
-      <div class="panel-controls">
-        <div><label for="p0">Osc mix</label><output for="p0" id="v0">50%</output>
-          <input id="p0" type="range" min="0" max="100" value="50" oninput="document.getElementById('v0').value = this.value + '%'"></div>
-        <div><label for="p1">Cutoff</label><output for="p1" id="v1">76%</output>
-          <input id="p1" type="range" min="0" max="100" value="76" oninput="document.getElementById('v1').value = this.value + '%'"></div>
-        <div><label for="p2">Resonance</label><output for="p2" id="v2">20%</output>
-          <input id="p2" type="range" min="0" max="100" value="20" oninput="document.getElementById('v2').value = this.value + '%'"></div>
-        <div><label for="p3">Env amount</label><output for="p3" id="v3">45%</output>
-          <input id="p3" type="range" min="0" max="100" value="45" oninput="document.getElementById('v3').value = this.value + '%'"></div>
+      <h2 id="panel-title">Panel concept</h2>
+      <p>The proposed panel puts oscillator balance and filter controls on one page for shaping a patch from the Maschine+ encoders. Move a slider to try its encoder.</p>
+      <div class="panel-screens">
+        <fieldset><legend>Oscillator</legend><div class="encoder-pair">
+          <div class="encoder" style="--angle: 0.0deg">
+            <label for="p0">Osc mix</label><span class="dial" aria-hidden="true"></span>
+            <output for="p0" id="v0">50%</output><input id="p0" type="range" min="0" max="100" value="50">
+          </div>
+          <div class="encoder" style="--angle: -13.5deg">
+            <label for="p1">Env amount</label><span class="dial" aria-hidden="true"></span>
+            <output for="p1" id="v1">45%</output><input id="p1" type="range" min="0" max="100" value="45">
+          </div>
+        </div></fieldset>
+        <fieldset><legend>Filter</legend><div class="encoder-pair">
+          <div class="encoder" style="--angle: 70.2deg">
+            <label for="p2">Cutoff</label><span class="dial" aria-hidden="true"></span>
+            <output for="p2" id="v2">76%</output><input id="p2" type="range" min="0" max="100" value="76">
+          </div>
+          <div class="encoder" style="--angle: -81.0deg">
+            <label for="p3">Resonance</label><span class="dial" aria-hidden="true"></span>
+            <output for="p3" id="v3">20%</output><input id="p3" type="range" min="0" max="100" value="20">
+          </div>
+        </div></fieldset>
       </div>
     </section>
     <div class="project-body">
@@ -54,5 +66,6 @@
         </script>
       </div>
     </div><a href="#main">Back to top ↑</a></footer>
+  <script src="panel-preview.js"></script>
 </body>
 </html>

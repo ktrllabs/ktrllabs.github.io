@@ -143,11 +143,6 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 .catalog-maschine h3 { margin: 6px 0; }
 .catalog-maschine img { max-width: 220px; }
 .guide-link { display: inline-block; color: #e2c385; margin-top: 16px; text-decoration: underline; text-underline-offset: 4px; }
-.plugin-list { margin-top: 20px; border-top: 1px solid var(--line); }
-.plugin-list a { display: grid; grid-template-columns: minmax(110px, .5fr) 1fr auto; align-items: center; gap: 18px; border-bottom: 1px solid var(--line); padding: 18px 8px; }
-.plugin-list a:hover, .catalog-maschine:hover { background-color: var(--surface); }
-.plugin-list strong { font-size: 20px; }
-.plugin-list span { color: var(--muted); }
 .setup-guide { margin: 48px 0 32px; display: grid; grid-template-columns: 1fr 1.5fr; gap: 24px; border-top: 1px solid var(--line); padding-top: 32px; }
 .setup-guide ol { padding-left: 1.4em; margin: 0; line-height: 1.6; }
 .setup-guide li + li { margin-top: 12px; }
@@ -156,19 +151,36 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
   .maschine-banner img { width: 130px; align-self: flex-end; }
   .catalog-maschine img { display: none; }
   .setup-guide { grid-template-columns: 1fr; }
-  .plugin-list a { gap: 8px; }
 }
 
-.port-cards { margin-top: 20px; }
 .port-art { display: block; width: 100%; height: auto; border-radius: 11px 11px 0 0; border-bottom: 1px solid var(--line); }
 
 .panel-study { --control: #f5ae90; padding: clamp(20px, 3vw, 40px); margin-bottom: 32px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 .panel-study.je-8086 { --control: #9acfea; }
 .panel-study h2 { font-size: clamp(25px, 3vw, 36px); }
 .panel-study p { max-width: 65ch; margin: 10px 0 24px; color: var(--muted); line-height: 1.6; }
-.panel-controls { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.panel-controls > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; }
-.panel-controls output { color: var(--control); font: 13px var(--mono); }
-.panel-controls input { grid-column: 1/-1; width: 100%; margin: 0; min-height: 28px; accent-color: var(--control); }
-@media (max-width: 880px) { .panel-controls { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 480px) { .panel-controls { grid-template-columns: 1fr; } }
+
+.instrument-racks { display: grid; gap: 18px; margin-top: 24px; }
+.ostirus { --phosphor: #f8af94; }
+.je-8086 { --phosphor: #a6d7ed; }
+.instrument-rack { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.instrument-rack a { display: grid; grid-template-columns: 1fr 1.35fr; padding: clamp(18px, 3vw, 38px); align-items: center; gap: 24px; border-radius: inherit; }
+.instrument-rack a:hover { box-shadow: inset 0 0 0 1px var(--phosphor); }
+.rack-info h3 { margin: 12px 0 6px; }
+.rack-info .guide-link { color: var(--phosphor); }
+.rack-visual { background: #101313; padding: 8px; border: 1px solid #46504b; border-radius: 8px; }
+.rack-visual img { display: block; width: 100%; height: auto; }
+.display-strip, .panel-screens, .encoder-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.display-strip { margin-top: 8px; }
+.display-strip > span, .panel-screens fieldset { color: var(--phosphor); background: #191d1c; border: 1px solid #38413c; padding: 10px 14px; font-family: var(--mono); }
+.display-strip small { display: block; margin-top: 4px; color: var(--muted); }
+.panel-screens { background: #101312; padding: 14px; border: 1px solid var(--line); border-radius: 8px; gap: 12px; }
+.panel-screens fieldset { min-width: 0; margin: 0; border-radius: 5px; }
+.panel-screens legend { padding: 0 6px; font-size: 14px; }
+.encoder { display: grid; justify-items: center; gap: 7px; padding: 10px 0; }
+.encoder label { font-size: 13px; color: var(--ink); }
+.encoder output { font-size: 14px; }
+.encoder input { width: min(100%, 105px); min-width: 0; height: 24px; margin: 0; accent-color: var(--phosphor); }
+.dial { display: block; width: 45px; height: 45px; border: 2px solid #647069; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #49504c, #232725 75%); position: relative; transform: rotate(var(--angle)); }
+.dial::after { content: ""; position: absolute; top: 4px; left: calc(50% - 1px); width: 2px; height: 12px; background: var(--phosphor); }
+@media (max-width: 650px) { .instrument-rack a, .panel-screens { grid-template-columns: 1fr; } }
