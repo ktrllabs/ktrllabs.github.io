@@ -133,3 +133,28 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 @media (max-width: 600px) {
   .mast:has(.support-nav) { flex-wrap: wrap; padding-block: 10px; }
 }
+
+.maschine-banner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: clamp(24px, 4vw, 58px); border: 1px solid #534b37; border-radius: 14px; background: radial-gradient(ellipse at 85% 40%, #3e3b2b, #20251f 55%, #19201b); }
+.maschine-banner img { display: block; width: min(32%, 320px); height: auto; }
+.maschine-banner .eyebrow { color: #e2c385; }
+.maschine-banner h1 { font-size: clamp(40px, 5vw, 80px); line-height: 1; margin: 12px 0 16px; }
+.maschine-banner p:not(.eyebrow), .guide-intro { max-width: 62ch; line-height: 1.6; color: var(--muted); }
+.catalog-maschine { margin-top: 22px; }
+.catalog-maschine h3 { margin: 6px 0; }
+.catalog-maschine img { max-width: 220px; }
+.guide-link { display: inline-block; color: #e2c385; margin-top: 16px; text-decoration: underline; text-underline-offset: 4px; }
+.plugin-list { margin-top: 20px; border-top: 1px solid var(--line); }
+.plugin-list a { display: grid; grid-template-columns: minmax(110px, .5fr) 1fr auto; align-items: center; gap: 18px; border-bottom: 1px solid var(--line); padding: 18px 8px; }
+.plugin-list a:hover, .catalog-maschine:hover { background-color: var(--surface); }
+.plugin-list strong { font-size: 20px; }
+.plugin-list span { color: var(--muted); }
+.setup-guide { margin: 48px 0 32px; display: grid; grid-template-columns: 1fr 1.5fr; gap: 24px; border-top: 1px solid var(--line); padding-top: 32px; }
+.setup-guide ol { padding-left: 1.4em; margin: 0; line-height: 1.6; }
+.setup-guide li + li { margin-top: 12px; }
+@media (max-width: 600px) {
+  .maschine-banner { flex-direction: column; align-items: flex-start; }
+  .maschine-banner img { width: 130px; align-self: flex-end; }
+  .catalog-maschine img { display: none; }
+  .setup-guide { grid-template-columns: 1fr; }
+  .plugin-list a { gap: 8px; }
+}
