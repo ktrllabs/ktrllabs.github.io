@@ -164,16 +164,25 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 .ostirus { --phosphor: #f8af94; }
 .je-8086 { --phosphor: #a6d7ed; }
 .instrument-rack { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-.instrument-rack a { display: grid; grid-template-columns: 1fr 1.35fr; padding: clamp(18px, 3vw, 38px); align-items: center; gap: 24px; border-radius: inherit; }
-.instrument-rack a:hover { box-shadow: inset 0 0 0 1px var(--phosphor); }
-.rack-info h3 { margin: 12px 0 6px; }
-.rack-info .guide-link { color: var(--phosphor); }
-.rack-visual { background: #101313; padding: 8px; border: 1px solid #46504b; border-radius: 8px; }
-.rack-visual img { display: block; width: 100%; height: auto; }
-.display-strip, .panel-screens, .encoder-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.display-strip { margin-top: 8px; }
-.display-strip > span, .panel-screens fieldset { color: var(--phosphor); background: #191d1c; border: 1px solid #38413c; padding: 10px 14px; font-family: var(--mono); }
-.display-strip small { display: block; margin-top: 4px; color: var(--muted); }
+.rack-body { display: grid; grid-template-columns: .9fr 1.1fr; padding: clamp(18px, 3vw, 40px); align-items: center; gap: clamp(16px, 4vw, 54px); }
+.rack-info h3 { font-size: clamp(32px, 4vw, 58px); margin: 12px 0; }
+.rack-info > p:last-child { color: var(--muted); line-height: 1.6; max-width: 40ch; }
+.rack-visual img { display: block; width: 100%; height: auto; border-radius: 7px; }
+.rack-actions { margin: 0 clamp(18px, 3vw, 40px); padding: 16px 0; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; align-items: center; flex-wrap: wrap; }
+.rack-actions span { color: var(--muted); font-size: 14px; }
+.rack-actions a { background: #c9efae; color: #162319; padding: 11px 16px; border-radius: 6px; font-weight: 650; }
+.rack-actions a:hover { background: #e4f8d5; }
+.panel-screens, .encoder-pair, .faceplate, .face-knobs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.faceplate { margin-top: 9px; border-radius: 7px; padding: 8px; }
+.ostirus .faceplate, .panel-study.ostirus .panel-screens { background: linear-gradient(155deg,#e1e1db,#8b8d91); color: #23252a; }
+.je-8086 .faceplate, .panel-study.je-8086 .panel-screens { background: linear-gradient(155deg,#293e67,#14233f); color: #e2eaf9; }
+.face-section { border: 1px solid currentColor; border-radius: 4px; overflow: hidden; }
+.face-section strong { display: block; padding: 4px; font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; text-align: center; background: #151b20; color: var(--phosphor); }
+.face-knobs { padding: 6px 2px; gap: 0; }
+.face-knobs span { display: grid; justify-items: center; gap: 4px; font: 11px var(--mono); text-align: center; }
+.face-knobs small { background: #192024; color: var(--phosphor); padding: 2px 6px; border-radius: 3px; }
+.face-knobs .dial { width: 30px; height: 30px; box-shadow: 0 2px 3px #0007; }
+.panel-screens fieldset { color: var(--phosphor); background: #191d1c; border: 1px solid #38413c; padding: 10px 14px; font-family: var(--mono); }
 .panel-screens { background: #101312; padding: 14px; border: 1px solid var(--line); border-radius: 8px; gap: 12px; }
 .panel-screens fieldset { min-width: 0; margin: 0; border-radius: 5px; }
 .panel-screens legend { padding: 0 6px; font-size: 14px; }
@@ -183,4 +192,4 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 .encoder input { width: min(100%, 105px); min-width: 0; height: 24px; margin: 0; accent-color: var(--phosphor); }
 .dial { display: block; width: 45px; height: 45px; border: 2px solid #647069; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #49504c, #232725 75%); position: relative; transform: rotate(var(--angle)); }
 .dial::after { content: ""; position: absolute; top: 4px; left: calc(50% - 1px); width: 2px; height: 12px; background: var(--phosphor); }
-@media (max-width: 650px) { .instrument-rack a, .panel-screens { grid-template-columns: 1fr; } }
+@media (max-width: 650px) { .rack-body, .panel-screens { grid-template-columns: 1fr; } }
