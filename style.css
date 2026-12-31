@@ -193,3 +193,16 @@ footer { padding-block: 16px; border-top: 1px solid var(--line); color: var(--mu
 .dial { display: block; width: 45px; height: 45px; border: 2px solid #647069; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #49504c, #232725 75%); position: relative; transform: rotate(var(--angle)); }
 .dial::after { content: ""; position: absolute; top: 4px; left: calc(50% - 1px); width: 2px; height: 12px; background: var(--phosphor); }
 @media (max-width: 650px) { .rack-body, .panel-screens { grid-template-columns: 1fr; } }
+
+@media (min-width: 960px) {
+  .app-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 601px) and (max-width: 959px) {
+  .app-cards .card:last-child { grid-column: 1 / -1; }
+  .app-cards .card:last-child .card-link { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+}
+.app-cards .card-title { gap: 8px; }
+.app-cards .round-arrow { flex-shrink: 0; }
+.kre8-art { aspect-ratio: 1000 / 420; background: #181b1d; }
+.kre8-strip { position: absolute; top: 50%; left: 17%; width: 160%; height: auto; transform: translateY(-50%); }
+.kre8-preview { max-width: 960px; }
